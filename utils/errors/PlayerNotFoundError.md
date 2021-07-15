@@ -1,4 +1,4 @@
-# PlayerNotFoundError extends [NotFoundError](notfounderror.md)
+# PlayerNotFoundError extends [NotFoundError](NotFoundError)
 Error for when a player isn't found.
 
 ## Constructor

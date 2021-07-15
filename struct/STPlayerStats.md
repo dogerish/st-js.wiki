@@ -10,15 +10,15 @@ constructor(
 )
 ```
 ### Arguments
-[STStats](stats.md)Resolvable objects. See [properties](#properties).
+[STStats](STStats)Resolvable objects. See [properties](#properties).
 
 ## Properties
 ### insta
-[STStats](stats.md)<br/>
+[STStats](STStats)<br/>
 The stats for instagib modes.
 ### effic
-[STStats](stats.md)<br/>
+[STStats](STStats)<br/>
 The stats for efficiency modes.
 ### total
-[STStats](stats.md)<br/>
+[STStats](STStats)<br/>
 The stats for all modes combined.

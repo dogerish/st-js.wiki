@@ -1,4 +1,4 @@
-# STPlayer extends [STAsync](async.md)
+# STPlayer extends [STAsync](STAsync)
 Class representing a player.
 
 ## Constructor
@@ -14,10 +14,10 @@ constructor(/*String*/ name)
 String<br/>
 The name of the player.
 ### country
-[STCountry](../struct/country.md)<br/>
+[STCountry](STCountry)<br/>
 The country the player is from.
 ### clan
-?[STClan](clan.md)<br/>
+?[STClan](STClan)<br/>
 The clan the player is in, if the player is in a clan.
 ### rank
 Number<br/>
@@ -47,29 +47,29 @@ What I interpret from this:
 ?Number<br/>
 The total number of games this player has played.
 ### duels
-[STWinStats](../struct/winstats.md)<br/>
+[STWinStats](STWinStats)<br/>
 Information about the player's duelling history. Wins, losses, ties, and total number of duels played.
 ### stats
-[STPlayerStats](../struct/playerstats.md)<br/>
+[STPlayerStats](STPlayerStats)<br/>
 The player's statistics.
 ### online
 Boolean<br/>
 True if the player is on a server.
 ### latestGames
-Array<[STGame](game.md)><br/>
+Array<[STGame](STGame)><br/>
 An array of the last ten games played.
 
 ## Methods
-Up to [STAsync](async.md) specifications. Specific notes:
+Up to [STAsync](STAsync) specifications. Specific notes:
 ### fetch
 #### Errors
-Throws a [PlayerNotFoundError](../utils/errors/playernotfounderror.md) if the player isn't found.
+Throws a [PlayerNotFoundError](PlayerNotFoundError) if the player isn't found.
 ### fetchActivity
 ```js
 async /*Array<STActivity>*/ fetchActivity()
 ```
 Asynchronously fetches activity data for this player
-#### Return: Array<[STActivity](../struct/activity.md)>
+#### Return: Array<[STActivity](STActivity)>
 An array of the number of games the player played per day for the last 15 days. Days with no games are omitted.
 
 ## Static Methods

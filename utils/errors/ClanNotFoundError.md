@@ -1,4 +1,4 @@
-# ClanNotFoundError extends [NotFoundError](notfounderror.md)
+# ClanNotFoundError extends [NotFoundError](NotFoundError)
 Error for when SauerTracker fails to find a clan.
 
 ## Constructor

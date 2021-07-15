@@ -1,5 +1,5 @@
 # STProperty
-Structure for properties used in [`STAsync`](../class/async.md) classes.
+Structure for properties used in [`STAsync`](`STAsync`) classes.
 
 ## Constructor
 ```js

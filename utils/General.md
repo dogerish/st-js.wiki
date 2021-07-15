@@ -23,8 +23,8 @@ function /*Array<Array<STTeam>, Array<STGamePlayer>>*/ getTeamsAndPlayers(
 ```
 ### Arguments
 1. `/*Array<STTeamResolvable>*/ teams`
-	* The [STTeam](../struct/team.md)Resolvable objects to be converted. Properties: `name` and `score`.
+	* The [STTeam](STTeam)Resolvable objects to be converted. Properties: `name` and `score`.
 2. `/*Array<STGamePlayerResolvable>*/ players`
-	* The [STGamePlayer](../struct/gameplayer.md)Resolvable objects to be converted.
-### Return: Array<Array<[STTeam](../struct/team.md)>, Array<[STGamePlayer](../struct/gameplayer.md)>>
+	* The [STGamePlayer](STGamePlayer)Resolvable objects to be converted.
+### Return: Array<Array<[STTeam](STTeam)>, Array<[STGamePlayer](STGamePlayer)>>
 An array containing two arrays: the first containing the teams, and the second containing the players.

@@ -9,15 +9,15 @@ constructor(/*Object*/ obj)
 1. `/*Object*/ obj`
 	* An Object containing the properties to take from:
 
-| Type           | Property                                       |
-| -------------- | ---------------------------------------------- |
-| mapName        | String                                         |
-| gameMode       | String                                         |
-| gameType       | String                                         |
-| timeLeft       | Number                                         |
-| timeLeftString | String                                         |
-| teams          | Array<[STTeam](team.md)Resolvable>             |
-| players        | Array<[STGamePlayer](gameplayer.md)Resolvable> |
+| Type           | Property                                      |
+| -------------- | --------------------------------------------- |
+| mapName        | String                                        |
+| gameMode       | String                                        |
+| gameType       | String                                        |
+| timeLeft       | Number                                        |
+| timeLeftString | String                                        |
+| teams          | Array<[STTeam](STTeam)Resolvable>             |
+| players        | Array<[STGamePlayer](STGamePlayer)Resolvable> |
 
 ## Properties
 ### map
@@ -36,8 +36,8 @@ How many total seconds are left in the game.
 String<br/>
 How much time is left in the game, expressed as a String. Ex: `4:20`.
 ### teams
-Array<[STTeam](team.md)><br/>
+Array<[STTeam](STTeam)><br/>
 An array of the teams playing.
 ### players
-Array<[STGamePlayer](gameplayer.md)><br/>
+Array<[STGamePlayer](STGamePlayer)><br/>
 An array of the players, including spectators.

@@ -1,4 +1,4 @@
-# STGame extends [STAsync](async.md)
+# STGame extends [STAsync](STAsync)
 Class representing a game.
 
 ## Constructor
@@ -17,16 +17,16 @@ The SauerTracker game ID.
 Date<br/>
 The date when this game happened.
 ### server
-[STServer](server.md)<br/>
+[STServer](STServer)<br/>
 The server used for the game.
 ### clients
 Number<br/>
 Number of clients that were present.
 ### teams
-Array<[STTeam](../struct/team.md)><br/>
+Array<[STTeam](STTeam)><br/>
 An array containing the teams that participated.
 ### players
-Array<[STGamePlayer](../struct/gameplayer.md)><br/>
+Array<[STGamePlayer](STGamePlayer)><br/>
 An array of the players involved, including spectators.
 ### meta
 Array<String, Number><br/>
@@ -48,10 +48,10 @@ String<br/>
 The name of the map this game was played on.
 
 ## Methods
-To specification of [STAsync](async.md). Notes:
+To specification of [STAsync](STAsync). Notes:
 ### fetch
 #### Errors
-Throws a [GameNotFoundError](../utils/errors/gamenotfounderror.md) if the game isn't found.
+Throws a [GameNotFoundError](GameNotFoundError) if the game isn't found.
 
 ## Static Methods
 ### find
@@ -64,5 +64,5 @@ Asynchronously finds up to 20 games that match the given query. Both arguments a
 	* The host server of the game.
 2. `/*Number*/ port`
 	* The port of the server.
-#### Return: [STResults](../struct/results.md)
+#### Return: [STResults](STResults)
 The search results and stats.

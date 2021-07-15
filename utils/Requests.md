@@ -21,8 +21,8 @@ In the above example, `name` will be passed through `encodeURIComponent()` befor
 ### Return: Promise<Object>
 Returns a promise for an Object of the JSON data that the API supposedly returns.
 ### Errors
-* Rejects with an [HTTPError](errors/httperror.md) if the response status code is not 200.
-* Rejects with a [NonJSONReturnError](errors/nonjsonreturnerror.md) if it fails to parse the data.
+* Rejects with an [HTTPError](HTTPError) if the response status code is not 200.
+* Rejects with a [NonJSONReturnError](NonJSONReturnError) if it fails to parse the data.
 
 ## requestv2
 Make a request to `${HOST}/api/v2/${path}`. Same path retrieval as [request](#request).
@@ -40,4 +40,4 @@ Same as [request](#request).
 1. `/*Error*/ error`
 	* The error to check.
 ### Return: Boolean
-Whether or not the error is an [HTTPError](errors/httperror.md) with code 404.
+Whether or not the error is an [HTTPError](HTTPError) with code 404.

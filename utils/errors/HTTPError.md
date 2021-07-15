@@ -1,4 +1,4 @@
-# HTTPError extends [SelfAwareError](selfawareerror.md)
+# HTTPError extends [SelfAwareError](SelfAwareError)
 
 ## Constructor
 ```js

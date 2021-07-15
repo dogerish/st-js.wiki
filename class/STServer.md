@@ -1,4 +1,4 @@
-# STServer extends [STAsync](async.md)
+# STServer extends [STAsync](STAsync)
 Class representing a server.
 
 ## Constructor
@@ -37,16 +37,16 @@ Whether or not the server is full.
 Boolean<br/>
 Whether or not the server is a zombie server.
 ### game
-[STLiveGame](../struct/livegame.md)<br/>
+[STLiveGame](STLiveGame)<br/>
 The game that's currently in progress on the server.
 ### masterMode
 String<br/>
 The current master mode of the server.
 ### info
-[STServerInfo](../struct/serverinfo.md)<br/>
+[STServerInfo](STServerInfo)<br/>
 The server info.
 ### country
-[STCountry](../struct/country.md)<br/>
+[STCountry](STCountry)<br/>
 Where the server is based.
 ### version
 Number<br/>
@@ -59,16 +59,16 @@ How many games have been played on the server.
 The server's rank.
 
 ## Methods
-Meets specification in [STAsync](async.md). Notes:
+Meets specification in [STAsync](STAsync). Notes:
 ### fetch
 #### Errors
-Throws a [ServerNotFoundError](../utils/errors/servernotfounderror.md) if the server isn't found.
+Throws a [ServerNotFoundError](ServerNotFoundError) if the server isn't found.
 ### fetchActivity
 ```js
 async /*STServerActivity*/ fetchActivity()
 ```
 Asynchronously fetches server activity.
-#### Return: [STServerActivity](../struct/serveractivity.md)
+#### Return: [STServerActivity](STServerActivity)
 The activity on the server.
 
 ## Static Methods
@@ -77,5 +77,5 @@ The activity on the server.
 static async /*Array<STServer>*/ list()
 ```
 Static method that asynchronously gets a list of all servers online.
-#### Return: Array<[STServer](server.md)>
+#### Return: Array<[STServer](STServer)>
 Array of all servers online.

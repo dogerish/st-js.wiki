@@ -17,7 +17,7 @@ constructor(/*Array<String>*/ neededProps, /*Object*/ from)
 Boolean<br/>
 True after [`this.copyProps()`](#copyprops) is called and finds all non-optional [`this._neededProps`](#_neededprops) to be present in this.
 ### \_neededProps
-Array<[STProperty](../struct/property.md)><br/>
+Array<[STProperty](STProperty)><br/>
 Array containing all the properties needed for [`this._full`](#_full) to be true.
 
 ## Methods
@@ -29,26 +29,26 @@ Copies the properties of `from` to `this`.
 #### Arguments
 1. `/*Object*/ from`
 	* The object from which to copy properties from. Only the properties that are in both [`this._neededProps`](#_neededprops) and in `from` are copied.
-#### Return: [STAsync](async.md)
+#### Return: [STAsync](STAsync)
 Returns `this`.
 
 ### fetch
 ```js
 async /*STAsync*/ fetch()
 ```
-Asynchronously fetches the data for this object and then updates [`this._full`](#_full). Must be overridden by child classes or else it will simply throw a [NoOverrideError](../utils/errors/nooverrideerror.md).
-#### Return: [STAsync](async.md)
+Asynchronously fetches the data for this object and then updates [`this._full`](#_full). Must be overridden by child classes or else it will simply throw a [NoOverrideError](NoOverrideError).
+#### Return: [STAsync](STAsync)
 Returns `this`.
 #### Errors
-Should throw an instance of [NotFoundError](../utils/errors/notfounderror.md) if whatever this is representing isn't found.
+Should throw an instance of [NotFoundError](NotFoundError) if whatever this is representing isn't found.
 
 ### set
 ```js
 /*STAsync*/ set(/*Object*/ from)
 ```
-Sets properties of `this` according to `from`, assuming `from` was the return of an API call. Must be overridden by child classes or else it will simply throw a [NoOverrideError](../utils/errors/nooverrideerror.md).
+Sets properties of `this` according to `from`, assuming `from` was the return of an API call. Must be overridden by child classes or else it will simply throw a [NoOverrideError](NoOverrideError).
 #### Arguments
 1. `/*Object*/ from`
 	* The object containing the data to take. Updates [`this._full`](#_full) afterward.
-#### Return: [STAsync](async.md)
+#### Return: [STAsync](STAsync)
 Returns `this`.

@@ -24,8 +24,8 @@ constructor(/*Array<Object>*/ day, /*Array<Object>*/ month)
 
 ## Properties
 ### day
-Array<[STActivity](activity.md)><br/>
+Array<[STActivity](STActivity)><br/>
 The day activity of the server. Number of players at different times of today.
 ### month
-Array<[STActivity](activity.md)><br/>
+Array<[STActivity](STActivity)><br/>
 The month activity of the server. Number of games per day for the last 15 days.

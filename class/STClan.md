@@ -1,4 +1,4 @@
-# STClan extends [STAsync](async.md)
+# STClan extends [STAsync](STAsync)
 Class for clan information.
 
 ## Constructor
@@ -20,10 +20,10 @@ The title of the clan.
 String<br/>
 A link to the clan's website.
 ### games
-Array<[STGame](game.md)><br/>
+Array<[STGame](STGame)><br/>
 The last 10 games that this clan participated in.
 ### members
-Array<[STClanMember](../struct/clanmember.md)><br/>
+Array<[STClanMember](STClanMember)><br/>
 The members of this clan.
 ### rank
 Number<br/>
@@ -35,14 +35,14 @@ The win rate of this clan. `(wins + ties / 2) / totalGames`.
 Number<br/>
 How many points the clan has. `(wins + ties / 2)^2 / totalGames`.
 ### winstats
-[STWinStats](../struct/winstats.md)<br/>
+[STWinStats](STWinStats)<br/>
 The statistics on wins, losses, ties, and total games.
 
 ## Methods
-Overrides all needed functions to specification of [STAsync](async.md). Specific notes:
+Overrides all needed functions to specification of [STAsync](STAsync). Specific notes:
 ### fetch
 #### Errors
-Throws a [ClanNotFoundError](../utils/errors/clannotfounderror.md) if the clan is not found by the API.
+Throws a [ClanNotFoundError](ClanNotFoundError) if the clan is not found by the API.
 
 ## Static Methods
 ### list

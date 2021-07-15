@@ -14,7 +14,7 @@ constructor(/*String*/ name, /*DateResolvable*/ lastseen)
 ## Properties
 ### name
 String<br/>
-The name of the member. Can be resolved into an [STPlayer](../class/player.md).
+The name of the member. Can be resolved into an [STPlayer](STPlayer).
 ### lastseen
 Date<br/>
 The date at which the member was last seen.

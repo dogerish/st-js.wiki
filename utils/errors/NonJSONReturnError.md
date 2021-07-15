@@ -1,4 +1,4 @@
-# NonJSONReturnError extends [SelfAwareError](selfawareerror.md)
+# NonJSONReturnError extends [SelfAwareError](SelfAwareError)
 Error for when an API request does not return [valid] JSON.
 
 ## Constructor

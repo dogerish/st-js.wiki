@@ -1,4 +1,4 @@
-# NotFoundError extends [SelfAwareError](selfawareerror.md)
+# NotFoundError extends [SelfAwareError](SelfAwareError)
 Error for when something isn't found.
 
 ## Constructor

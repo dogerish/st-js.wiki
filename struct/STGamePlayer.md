@@ -7,13 +7,13 @@ constructor(/*Object*/ obj)
 ```
 ### Arguments
 1. `/*Object*/ obj`
-	* The object to take properties from. This should be [STStats](stats.md)Resolvable and also have these properties:
+	* The object to take properties from. This should be [STStats](STStats)Resolvable and also have these properties:
 
-| Type              | Property |
-| ----------------- | -------- |
-| String            | name     |
-| Number            | state    |
-| [STTeam](team.md) | team     |
+| Type             | Property |
+| ---------------- | -------- |
+| String           | name     |
+| Number           | state    |
+| [STTeam](STTeam) | team     |
 
 ## Properties
 ### name
@@ -32,8 +32,8 @@ The state of the player.
 | 5     | Spectator |
 
 ### stats
-[STStats](stats.md)<br/>
+[STStats](STStats)<br/>
 The player's stats.
 ### team
-[STTeam](team.md)<br/>
+[STTeam](STTeam)<br/>
 The team the player is on.

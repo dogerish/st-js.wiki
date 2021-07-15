@@ -1,4 +1,4 @@
-# GameNotFoundError extends [NotFoundError](notfounderror.md)
+# GameNotFoundError extends [NotFoundError](NotFoundError)
 Error for when SauerTracker fails to find a game.
 
 ## Constructor

@@ -1,4 +1,4 @@
-# NoOverrideError extends [SelfAwareError](selfawareerror.md)
+# NoOverrideError extends [SelfAwareError](SelfAwareError)
 Error for when a method which needs to be overridden to be used is not overridden.
 
 ## Constructor

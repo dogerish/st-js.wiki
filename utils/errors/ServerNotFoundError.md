@@ -1,4 +1,4 @@
-# ServerNotFoundError extends [NotFoundError](notfounderror.md)
+# ServerNotFoundError extends [NotFoundError](NotFoundError)
 Error for when SauerTracker fails to find a server.
 
 ## Constructor
