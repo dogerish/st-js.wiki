@@ -1,0 +1,24 @@
+#! /bin/bash
+
+for f in "$@"
+do
+	echo "$f"
+	read -a input
+	: "
+	if input empty, just use the filename minus .md
+	else use the words combined and capitalized
+	move $f to ST${new}.md
+	"
+	dir="$(dirname "$f")"
+	f="$(basename "$f")"
+	if (( ! ${#input} ))
+	then
+		input=("${f%.md}")
+	fi
+	new=""
+	for word in "${input[@]}"
+	do
+		new+="${word^}"
+	done
+	echo mv -v "$dir/$f" "$dir/ST${new}.md"
+done

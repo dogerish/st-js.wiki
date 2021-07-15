@@ -1,0 +1,23 @@
+#! /bin/bash
+
+for file in "$@"
+do
+	dir="$(dirname "$file")"
+	f="$(basename "$file")"
+	f="${file%error.md}"
+	[[ "$f" == *"notfound" ]]
+	isnf=$(( ! $? ))
+	(( isnf )) && f="${f%notfound}"
+
+	echo "$file"
+	read -a input
+	(( ! ${#input} )) && input=("$f")
+
+	f=""
+	for word in "${input[@]}"
+	do f+="${word^}"
+	done
+	(( isnf )) && f+=NotFound
+
+	mv -v "$file" "${dir}/${f}Error.md"
+done
