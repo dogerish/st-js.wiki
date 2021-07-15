@@ -2,6 +2,7 @@
 * [HOST](#host)
 * [request\`\`](#request)
 * [requestv2\`\`](#requestv2)
+* [is404](#is404)
 
 ## HOST
 ```js
