@@ -1,4 +1,5 @@
-# [![Home (casa-stilizzata ⋆ G.S. Trasporti & Servizi)](https://media.discordapp.net/attachments/828692691625705523/828697581370212383/16176472897736836938298272363024.png)](Home)
+[![Home (casa-stilizzata ⋆ G.S. Trasporti & Servizi)](https://media.discordapp.net/attachments/828692691625705523/828697581370212383/16176472897736836938298272363024.png)](Home)
+
 ## Classes
 * [STAsync](STAsync)
 	* [STClan](STClan)
