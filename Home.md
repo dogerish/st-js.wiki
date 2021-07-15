@@ -6,39 +6,39 @@ const exports = require("sauertracker");
 
 ## Classes
 Found in: `exports.<class>`, `class/`
-* [STAsync](class/async.md)
-	* [STClan](class/clan.md)
-	* [STGame](class/game.md)
-	* [STPlayer](class/player.md)
-	* [STServer](class/server.md)
+* [STAsync](STAsync)
+	* [STClan](STClan)
+	* [STGame](STGame)
+	* [STPlayer](STPlayer)
+	* [STServer](STServer)
 
 ## Structures
 Found in: `exports.<struct>`, `struct/`
-* [STClanMember](struct/clanmember.md)
-* [STCountry](struct/country.md)
-* [STGamePlayer](struct/gameplayer.md)
-* [STLiveGame](struct/livegame.md)
-* [STMatch](struct/match.md)
-* [STPlayerStats](struct/playerstats.md)
-* [STProperty](struct/property.md)
-* [STResults](struct/results.md)
-* [STServerInfo](struct/serverinfo.md)
-* [STStats](struct/stats.md)
-* [STTeam](struct/team.md)
-* [STWinStats](struct/winstats.md)
+* [STClanMember](STClanMember)
+* [STCountry](STCountry)
+* [STGamePlayer](STGamePlayer)
+* [STLiveGame](STLiveGame)
+* [STMatch](STMatch)
+* [STPlayerStats](STPlayerStats)
+* [STProperty](STProperty)
+* [STResults](STResults)
+* [STServerInfo](STServerInfo)
+* [STStats](STStats)
+* [STTeam](STTeam)
+* [STWinStats](STWinStats)
 
 ## Utilities
 Found in: `exports.utils.<util>`, `utils/`
-* [General Utilities](utils/general.md) `exports.utils.general`
-* [Requests](utils/requests.md) `exports.utils.requests`
+* [General Utilities](General) `exports.utils.general`
+* [Requests](Requests) `exports.utils.requests`
 ### Errors
 Found in: `exports.utils.errors.<error>`, `utils/errors.js`
-* [SelfAwareError](utils/errors/selfawareerror.md)
-	* [NoOverrideError](utils/errors/nooverrideerror.md)
-	* [NonJSONReturnError](utils/errors/nonjsonreturnerror.md)
-	* [HTTPError](utils/errors/httperror.md)
-	* [NotFoundError](utils/errors/notfounderror.md)
-		* [ClanNotFoundError](utils/errors/clannotfounderror.md)
-		* [GameNotFoundError](utils/errors/gamenotfounderror.md)
-		* [PlayerNotFoundError](utils/errors/playernotfounderror.md)
-		* [ServerNotFoundError](utils/errors/servernotfounderror.md)
+* [SelfAwareError](SelfAwareError)
+	* [NoOverrideError](NoOverrideError)
+	* [NonJSONReturnError](NonJSONReturnError)
+	* [HTTPError](HTTPError)
+	* [NotFoundError](NotFoundError)
+		* [ClanNotFoundError](ClanNotFoundError)
+		* [GameNotFoundError](GameNotFoundError)
+		* [PlayerNotFoundError](PlayerNotFoundError)
+		* [ServerNotFoundError](ServerNotFoundError)
